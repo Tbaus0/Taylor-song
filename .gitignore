@@ -1,0 +1,11 @@
+# generated artifacts
+output/
+.tts_cache/
+model.json
+__pycache__/
+*.pyc
+
+# your own training lyrics stay local (may contain copyrighted text);
+# only the original starter_* files are committed
+training_lyrics/*
+!training_lyrics/starter_*.txt
